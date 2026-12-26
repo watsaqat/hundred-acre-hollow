@@ -1,0 +1,31 @@
+{
+  "flip_x": ["boss_queen"],
+  "boxes": {
+    "fg_bough": [0.04, 0.05, 0.59, 0.56],
+    "fg_fern": [0.59, 0.14, 0.96, 0.46],
+    "prop_brambles": [0.05, 0.62, 0.65, 0.93],
+    "prop_lantern": [0.66, 0.50, 0.90, 0.94],
+    "enemy_wizzle_windup": [0.02, 0.50, 0.45, 0.96],
+    "enemy_wizzle_attack": [0.46, 0.50, 0.99, 0.96]
+  },
+  "hole_lum": {
+    "prop_bell": 248,
+    "prop_bench": 242,
+    "prop_stick_house": 242,
+    "boss_queen": 248,
+    "enemy_scout_bee": 248,
+    "enemy_hive_lancer": 248,
+    "tile_turf": null,
+    "tile_wood": null,
+    "tile_bark": null,
+    "tile_hive": null,
+    "fg_bough": 246,
+    "fg_fern": 246,
+    "prop_brambles": 244,
+    "prop_lantern": 246,
+    "ui_honeypot": null,
+    "ui_heart": null,
+    "prop_signpost": null,
+    "prop_relic": null
+  }
+}

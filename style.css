@@ -1,0 +1,73 @@
+:root {
+  --bg-deep: #1d1712;
+  --bg-warm: #2a2018;
+  --parchment-edge: #6f583f;
+  --gold-glow: rgba(232, 189, 108, 0.2);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, var(--bg-warm) 0%, var(--bg-deep) 74%);
+  color: #f4ead6;
+  font-family: "Georgia", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+}
+
+.stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.book-frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  padding: 6px;
+  background: linear-gradient(145deg, #4b3928 0%, #2b2017 48%, #3c2d1f 100%);
+  box-shadow:
+    0 24px 68px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(242, 214, 158, 0.2),
+    0 0 42px var(--gold-glow);
+}
+
+#game-canvas {
+  display: block;
+  width: min(calc(100vw - 36px), calc((100vh - 36px) * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  background: #e9d9b7;
+  outline: none;
+  cursor: crosshair;
+  box-shadow: inset 0 0 0 1px var(--parchment-edge);
+  touch-action: none;
+}
+
+@media (max-width: 640px) {
+  .stage {
+    padding: 4px;
+  }
+  .book-frame {
+    padding: 3px;
+    border-radius: 6px;
+  }
+  #game-canvas {
+    width: calc(100vw - 14px);
+  }
+}

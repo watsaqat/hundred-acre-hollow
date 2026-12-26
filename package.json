@@ -1,0 +1,10 @@
+{
+  "name": "hundred-acre-hollow",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Hundred Acre Hollow — A hand-painted public-domain storybook Metroidvania based on A.A. Milne's 1926 & 1928 books.",
+  "scripts": {
+    "start": "python3 -m http.server 8123",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
